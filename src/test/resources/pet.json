@@ -1,0 +1,18 @@
+{
+  "id": 1296,
+  "category": {
+    "id": 1,
+    "name": "dog"
+  },
+  "name": "snoopie",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "string"
+    }
+  ],
+  "status": "pending"
+}
