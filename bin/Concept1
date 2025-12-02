@@ -1,0 +1,17 @@
+
+variables:
+
+-->variable in java is a data container that stores the data values during java program execution
+-->every variable is assigned data type which designates the type and quantity of value it can hold
+-->variable is a memory location name of the data
+->java variables have mainly three types
+
+1.Local : Local variables are a variable that are declared inside the body of a method
+2.instance : instance variables are defined without the static keyword they are declared outside any method , constructor, or block
+ --> these variables are specific to each instance of a class and are known as instance variables
+ 
+ 
+3.static : static variables are initialized only once , at the time of class loading , before the execution of the program starts
+--> these variables are shared among all instances of a class and are initialized before any instance variables
+
+

@@ -1,0 +1,73 @@
+
+variables:
+
+-->variable in java is a data container that stores the data values during java program execution
+-->every variable is assigned data type which designates the type and quantity of value it can hold
+-->variable is a memory location name of the data
+->java variables have mainly three types
+
+1.Local : Local variables are a variable that are declared inside the body of a method
+2.instance : instance variables are defined without the static keyword they are declared outside any method , constructor, or block
+ --> these variables are specific to each instance of a class and are known as instance variables
+ 
+ 
+3.static : static variables are initialized only once , at the time of class loading , before the execution of the program starts
+--> these variables are shared among all instances of a class and are initialized before any instance variables
+
+
+
+Arrays:
+-->  java array is a very common type of data structure which contains all the data values of same data type
+-->The data items put in the array are called elements and the first element in the array starts with index zero
+-->Arrays inherit the object class and implement the serializable and cloneable interfaces
+-->we can store primitive values or objects in an array
+
+Types of arrays
+1.Single dimensional array
+2.multidimensional array
+
+Array variables
+using array in your program is a 3 step process
+1.declaring your array  --> int[] arr or int arr[];
+2.constructing your array  --> intarr=new int[10];
+3.initialize your array --> intArray[0]=1;
+
+Array of objects: java array of objects as defined by its name, stores an array of objects . unlike a traditional array that stores values like string, integer, boolean etc an array of objects stores OBJECTS
+--> the array elements store the location of the reference variables of the object
+
+class obj[] = new class[array_length]
+
+
+Strings:
+-->a string in literal terms is a series of characters
+-->basic java string is basically an array of characters
+-->
+
+char[] arr={'e','r','y','t'}
+String str=new string(arr);
+
+-->string class java extends the object class
+
+--> string concatenation : concatenation is joining of two or more strings
+
+-->String s3=s1+s2;
+
+->length : string.length()
+
+--> indexOf: to find index of character
+str.indexOf('s');
+str.charAt(4); --> to find the character at what location
+str.compareTo() --> use this method compare to and specify the string that you would like to compare
+str.compareToIgnoreCase() --> use this in case you dont want the result to be case sensitive
+str.contain() --> use this method to check and specify the characters you need to check
+str.endsWith() --> returns true if the character sequence represented by the argument is a suffix of the character sequence represented by this object
+
+str.replace("str1","str2")
+str.replaceAll()
+str.replaceFirst()
+
+str.toLowerCase()
+str.toUpperCase()
+
+--> String is a final class, once created the value cannot be altered, thus string objects are called immutable
+--> JVM creates a memory location especially for strings called string con
