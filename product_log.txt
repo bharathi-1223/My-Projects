@@ -1,0 +1,1 @@
+Product{name='fan', price=600.99, category='Electronics', grade='A'}
