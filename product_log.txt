@@ -1,0 +1,2 @@
+Product{name='Laptop', price=999.99, category='Electronics', grade='A'}
+Product{name='fan', price=600.99, category='Electronics', grade='A'}
